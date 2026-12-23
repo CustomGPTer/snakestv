@@ -15,7 +15,7 @@ Snakes TV puts the classic phone snake game on your Android TV. Up to four snake
 
 ### Arena, made for the TV
 
-- **Up to four snakes:** Everyone in one arena, each in their own colour. Hit a wall or a snake and you're out. The last one left wins the round, and the first to five rounds wins.
+- **Up to four snakes:** Everyone in one arena, each in their own colour. Hit a wall or a snake and you're out. The last one left wins the round, and the first to five rounds wins. After two minutes the walls close in, so no round drags on.
 - **Computer snakes:** Easy, Normal or Hard snakes fill the empty seats, so one player can have a full game.
 - **Join or leave any time:** A new player takes over a computer's snake with their first press. If someone leaves, a computer snake carries on for them.
 - **Three speeds:** Relaxed for the family, Standard, or Fast for a proper fight.
@@ -31,13 +31,13 @@ Snakes TV puts the classic phone snake game on your Android TV. Up to four snake
 
 - **Nothing to install:** The controller opens in the phone's browser, on Android and iPhone, and fits on one screen with no scrolling.
 - **Steer your way:** A big direction pad and turn buttons, or a swipe touchpad. Swap sides if you're left-handed. Android phones buzz when you crash and when you win.
-- **Back where you were:** A locked phone or a lost signal puts you straight back in your seat. The pause screen shows the code again for anyone else.
+- **Back where you were:** A locked phone or a lost signal puts you straight back in your seat, and a one-player game waits for you. The pause screen shows the code again for anyone else.
 - **No phone needed:** Every screen and game works with the TV remote and with Bluetooth game controllers, up to four at once in Arena.
 
 ### Kept for every player
 
 - **Records and awards:** Best scores for every mode, streaks, stars, ranks and awards, kept on the TV for each player.
-- **Carry on later:** Stop a game half way and pick it up another day from the home screen.
+- **Carry on later:** Stop a game half way and pick it up another day from the home screen. Every player's stopped games are there.
 - **Retro phones:** Earn coins by playing to unlock two more phone styles, and choose from five LCD colours.
 - **Five soundtracks:** Original music and retro bleeps, all from the TV. Turn either one off in Settings.
 
