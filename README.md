@@ -39,7 +39,7 @@ Snakes TV puts the classic phone snake game on your Android TV. Up to four snake
 - **Records and awards:** Best scores for every mode, streaks, stars, ranks and awards, kept on the TV for each player.
 - **Carry on later:** Stop a game half way and pick it up another day from the home screen.
 - **Retro phones:** Earn coins by playing to unlock two more phone styles, and choose from five LCD colours.
-- **Five soundtracks:** Original music and retro bleeps, all from the TV, each with its own switch.
+- **Five soundtracks:** Original music and retro bleeps, all from the TV. Turn either one off in Settings.
 
 ## Download the Snakes TV APK
 
