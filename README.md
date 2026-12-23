@@ -15,9 +15,9 @@ Snakes TV puts the classic phone snake game on your Android TV. Up to four snake
 
 ### Arena, made for the TV
 
-- **Up to four snakes:** Everyone in one arena, each in their own colour. Hit a wall or a snake and you're out. The last one left wins the round, and the first to five rounds wins. After two minutes the walls close in, so no round drags on.
+- **Up to four snakes:** Everyone in one arena, each in their own colour. Hit a wall or a snake and you're out. The last one left wins the round, and the first to 3, 5 or 7 rounds wins: you choose. After two minutes the walls close in, so no round drags on.
 - **Computer snakes:** Easy, Normal or Hard snakes fill the empty seats, so one player can have a full game.
-- **Join or leave any time:** A new player takes over a computer's snake with their first press. If someone leaves, a computer snake carries on for them.
+- **Join or leave any time:** A new player takes over a computer's snake with their first press. If someone leaves, a computer snake carries on for them. Anyone playing can pause.
 - **Three speeds:** Relaxed for the family, Standard, or Fast for a proper fight.
 
 ### The games from the phone app
@@ -39,7 +39,7 @@ Snakes TV puts the classic phone snake game on your Android TV. Up to four snake
 - **Records and awards:** Best scores for every mode, streaks, stars, ranks and awards, kept on the TV for each player.
 - **Carry on later:** Stop a game half way and pick it up another day from the home screen. Every player's stopped games are there.
 - **Retro phones:** Earn coins by playing to unlock two more phone styles, and choose from five LCD colours.
-- **Five soundtracks:** Original music and retro bleeps, all from the TV. Turn either one off in Settings.
+- **Five soundtracks:** Over five minutes of original music and retro bleeps, all from the TV. Turn either one off in Settings.
 
 ## Download the Snakes TV APK
 
