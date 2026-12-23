@@ -1,10 +1,14 @@
-Snakes TV 1.0.0: the first release.
+Snakes TV 1.0.1: fairer Arena rounds, steadier phones and clearer screens.
 
-- Arena: up to four snakes on one TV, each player steering from their own phone. The last one left wins the round, and the first to five rounds wins.
-- Computer snakes at Easy, Normal or Hard fill the empty seats.
-- Every classic and modern game from Snakes: the 1997 and 2000 originals on the dot-matrix screen or a retro phone, nine full-colour modes, 200 missions, and daily and weekly challenges.
-- Play from phones (Android and iPhone, nothing to install), the TV remote or Bluetooth game controllers.
-- Records, awards and saved games for every player, kept on the TV.
-- Checks torusapps.com for updates and offers them on the home screen, never during a game.
+- After two minutes of an Arena round, the walls close in one ring at a time, so a round always ends.
+- When the last snakes crash together, the longest one wins the round.
+- Scores and records only count the part of a game you steered yourself.
+- A phone that drops out is noticed within seconds, and a one-player game waits for its player.
+- Every player's stopped games are on the home screen to carry on, newest first.
+- Every snake has its own marking as well as its colour, small print is bigger, and messages no longer cover the board.
+- Mazes you draw have no gaps in their walls on bigger boards.
+- Controllers, sound and the update box are steadier too.
 
-Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
+Installs over the earlier version and keeps everything.
+
+Details and downloads: https://torusapps.com/snakestv/
