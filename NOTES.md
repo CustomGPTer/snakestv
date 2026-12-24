@@ -1,8 +1,7 @@
-Snakes TV 1.0.3: games that wait for you, and a TV that knows you again.
+Snakes TV 1.0.4: the TV remote works on more TVs.
 
-- **Nothing is lost behind the TV's own boxes.** If voice search or the power menu comes up over a game, the snakes wait until you carry on.
-- **The TV knows you again.** If its address changes, your phone asks whether you've played before and gives you back your seat, scores and records.
-- **The TV's own screensaver can start** after five minutes with no game going and nobody pressing anything.
+- The TV remote now works in Arena on TVs that list their own remote as a game controller. On those, the snake you chose for the remote didn't turn, and pressing OK brought in a second one.
+- Game controllers still join with A, and can play beside the remote.
 
 Everything saved on the TV stays when you update.
 
