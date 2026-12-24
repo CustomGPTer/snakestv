@@ -1,15 +1,11 @@
-Snakes TV 1.0.2: match length, fairer starts, longer music.
+Snakes TV 1.0.3: games that wait for you, and a TV that knows you again.
 
-- Choose how long an Arena match lasts: first to 3, 5 or 7 rounds.
-- Snakes that face each other start on different rows, and swap rows each round.
-- Following right behind another snake's tail is safe, the same as with your own.
-- When only computer snakes are left in a round, it finishes in a couple of seconds.
-- Anyone playing Arena can pause it, and every screen says who did. A host whose phone drops out is host again when they return.
-- The five music tracks are far longer before they repeat, and the menus and the countdown have quiet sounds.
-- After losing a life there's a second to see where your snake is.
-- Zen scores and coins are added to your records whenever you leave.
-- The retro phone shows which button pauses, and big numbers and the screens behind the text are easier to read.
+- **Nothing is lost behind the TV's own boxes.** If voice search or the power menu comes up over a game, the snakes wait until you carry on.
+- **The TV knows you again.** If its address changes, your phone asks whether you've played before and gives you back your seat, scores and records.
+- **The TV's own screensaver can start** after five minutes with no game going and nobody pressing anything.
 
-Installs over the earlier version and keeps everything.
+Everything saved on the TV stays when you update.
+
+Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
 
 Details and downloads: https://torusapps.com/snakestv/
