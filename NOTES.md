@@ -1,7 +1,12 @@
-Snakes TV 1.0.7
+Snakes TV 1.0.8: put right for people joining on an older phone.
 
-New
-- French, Spanish and Portuguese (Brazil): the message when a Zen score is kept and the days-in-a-row line on Challenges now show in your language. They were still in English.
-- Snakes TV is in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
+- On phones with an older browser, the Left and Right buttons are full size again.
+- Your snake shows in its seat again on those phones.
 
-Nothing else has changed. Install over your current Snakes TV to keep everything.
+It affected iPhones that stop at iOS 15, such as the 6s and 7, and Android browsers from before late 2022. Nothing changes on newer phones or on the TV.
+
+Everything saved on the TV stays when you update.
+
+Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
+
+Details and downloads: https://torusapps.com/snakestv/
